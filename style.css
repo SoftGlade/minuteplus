@@ -5,8 +5,10 @@ header{justify-content:space-between}
 img{width:46px;border-radius:12px}
 a,summary{color:#92400c;text-decoration:none;cursor:pointer}
 a:hover{text-decoration:underline}
-details{border-radius:18px;background:white;padding:10px 16px}
-details a{display:block;padding:5px}
+details{position:relative;margin-left:auto;border-radius:18px;background:white;padding:10px 16px}
+details div{position:absolute;z-index:1;right:0;top:calc(100% + 6px);background:inherit;border-radius:18px;padding:6px;width:max-content;max-width:calc(100vw - 32px);max-height:min(260px,55vh);overflow:auto;overscroll-behavior:contain;box-shadow:0 6px 26px #0002}
+details a{display:block;padding:9px 14px;border-radius:12px}
+details a:hover,details a:focus-visible{background:#ff99331c;text-decoration:none}
 nav{margin:40px 0 24px;gap:6px}
 nav a,main div{padding:10px 16px;border-radius:24px;font-weight:600}
 nav [aria-current=true],main div{background:#24201f;color:white}

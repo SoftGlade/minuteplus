@@ -1,7 +1,17 @@
 <!doctype html>
 <html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MinutePlus · Поддержка</title><link rel="stylesheet" href="../style.css">
-<header><b><img alt="" src="../icon.png">MinutePlus</b><details><summary>◎ Русский</summary><a lang="de" hreflang="de" href="../support/de.html">Deutsch</a><a lang="en" hreflang="en" href="../support/index.html">English</a><a lang="es" hreflang="es" href="../support/es.html">Español</a><a lang="fr" hreflang="fr" href="../support/fr.html">Français</a><a lang="it" hreflang="it" href="../support/it.html">Italiano</a><a lang="pl" hreflang="pl" href="../support/pl.html">Polski</a><a lang="pt-BR" hreflang="pt-BR" href="../support/pt-BR.html">Português (Brasil)</a><a lang="ru" hreflang="ru" href="../support/ru.html">Русский</a><a lang="tr" hreflang="tr" href="../support/tr.html">Türkçe</a><a lang="uk" hreflang="uk" href="../support/uk.html">Українська</a></details></header>
+<header><b><img alt="" src="../icon.png">MinutePlus</b><details><summary>◎ Русский</summary><div><a lang="de" hreflang="de" href="../support/de.html">Deutsch</a><a lang="en" hreflang="en" href="../support/index.html">English</a><a lang="es" hreflang="es" href="../support/es.html">Español</a><a lang="fr" hreflang="fr" href="../support/fr.html">Français</a><a lang="it" hreflang="it" href="../support/it.html">Italiano</a><a lang="pl" hreflang="pl" href="../support/pl.html">Polski</a><a lang="pt-BR" hreflang="pt-BR" href="../support/pt-BR.html">Português (Brasil)</a><a lang="ru" hreflang="ru" href="../support/ru.html">Русский</a><a lang="tr" hreflang="tr" href="../support/tr.html">Türkçe</a><a lang="uk" hreflang="uk" href="../support/uk.html">Українська</a></div></details></header>
+<script>
+const menu = document.querySelector('details');
+document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false; });
+document.addEventListener('keydown', e => {
+  if (menu.open && e.key === 'Escape') {
+    menu.open = false;
+    menu.querySelector('summary').focus();
+  }
+});
+</script>
 <nav><a href="../support/ru.html" aria-current="true">Поддержка</a><a href="../privacy/ru.html" aria-current="false">Конфиденциальность</a></nav><main><h1>Чем помочь?</h1><p>Напишите нам, что вы вводили и какого результата ожидали. Укажите версию iOS и MinutePlus. Не присылайте личные данные и закрывайте их на снимках экрана.</p>
 <div><a href="mailto:lev.lsb56@gmail.com">lev.lsb56@gmail.com</a></div><section><h2>Как исправить ввод?</h2><p>Клавиша удаления стирает цифру. Ластик сначала очищает текущее слагаемое, повторное нажатие сбрасывает расчёт.</p></section><section><h2>Как продолжить расчёт?</h2><p>Откройте историю и нажмите на нужный результат. Чтобы скопировать число, коснитесь его на главном экране.</p></section></main>
 <footer>MinutePlus · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement ↗</a></footer></html>
